@@ -1,0 +1,1 @@
+sevgiler saygılar hayatı sevenler ve hayattan birtürlü gerçek mütlülühü bulamayanlar bulmaca bir hayat yaşadıhımızı teselli ederek gerçek mütlülühü bulucam sizlere anlamını yitirip karışık yaşamaktansa anlamını kazanıp olahan üstü sonuçlara ulaşmak lazım buda tatmin edici gerçek doru bir akılla olur ben şahsen bunun peşindeyim saygılar 
